@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node clock_test.mjs ../build/clock/digital-clock.ino.hex" },
+  "dependencies": { "avr8js": "0.21.1" }
+}
